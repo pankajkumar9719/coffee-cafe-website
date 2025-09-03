@@ -1,0 +1,927 @@
+body {
+    margin: 0px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.container {
+    background-image: url('assets/pexels-weekendplayer-735869.jpg');
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.nav img {
+    width: 50px;
+    height: 50px;
+    filter: brightness(0) invert(1);
+}
+
+.nav {
+    display: flex;
+    position: absolute;
+    margin: 30px 20px 0px 20px;
+    top: 0;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 40px;
+    padding: 7px 7px;
+    left: 0;
+    right: 0;
+}
+
+.elements {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.burger{
+    display: none;
+}
+.elements li a {
+    text-decoration: none;
+    color: #ffff;
+}
+
+.elements .res a {
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+
+.elements .res a:hover {
+    background-color: #fff;
+    color: #DDA15E;
+    transition: all 0.3s;
+}
+
+.items {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    z-index: 9;
+}
+
+.items em {
+    color: #DDA15E;
+}
+
+.items h2 {
+    margin: 0px;
+    font-size: 54px;
+}
+
+.items p {
+    margin: 0px;
+}
+
+.mybtn {
+    display: flex;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.mybtn a {
+    text-decoration: none;
+}
+
+.mybtn .btn {
+    /* border: 2px solid white; */
+    background-color: #fff;
+    border: 1px solid white;
+    padding: 7px 15px;
+    color: #DDA15E;
+    border-radius: 20px;
+    font-weight: bold;
+
+}
+
+.mybtn .btns {
+    padding: 7px 15px;
+    color: #fff;
+    background-color: #DDA15E;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.mybtn .btn:hover {
+    background: none;
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.mybtn .btns:hover {
+    background-color: #fff;
+    border: none;
+    color: #DDA15E;
+    transition: all 0.3s;
+}
+
+.container .items::after {
+    background-color: rgba(0, 0, 0, 0.65);
+    border-radius: 20px;
+    z-index: -1;
+    content: "";
+    position: absolute;
+    top: 56%;
+    left: 53%;
+    transform: translate(-55%, -50%) rotate(45deg);
+    width: 222px;
+    height: 300px;
+    pointer-events: none;
+}
+
+.about {
+    display: flex;
+    padding: 100px 87px;
+    position: relative;
+    gap: 40px;
+    align-items: stretch;
+    background-color: #4d3821;
+
+
+}
+
+.about>div {
+    flex: 1;
+}
+
+.about .imageabout {
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 500px;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 20px;
+    align-items: center;
+    border: 2px solid black;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.info {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(188, 108, 37, 1));
+    border-radius: 20px;
+    bottom: 0;
+    padding: 40px;
+    position: absolute;
+    color: #fff;
+    font-size: 28px;
+    pointer-events: none;
+}
+
+
+.textabout {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+    position: relative;
+    font-size: 20px;
+    align-items: start;
+    justify-content: start;
+    width: 100%;
+}
+
+.textabout h3 {
+    font-size: 50px;
+    line-height: 100px;
+    padding-bottom: 10px;
+    margin: 0;
+}
+
+.textabout p {
+    line-height: 30px;
+}
+
+.textabout .res {
+    border: 2px solid white;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 40px;
+    text-decoration: none;
+    color: #fff;
+}
+
+.textabout .res:hover {
+    background-color: #fff;
+    color: #DDA15E;
+    transition: all 0.3s;
+}
+
+.owners {
+    display: flex;
+    background-color: #b78752;
+    flex-direction: column;
+    position: relative;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 87px;
+}
+
+.heading {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.heading h3 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.cards {
+    display: flex;
+    position: relative;
+
+    gap: 20px;
+    height: 450px;
+    margin: 40px 20px;
+
+}
+
+.card-1 {
+    background-image: url('assets/portrait-elegant-old-man-wearing-suit.jpg');
+}
+
+.card-2 {
+    background-image: url('assets/smiley-business-woman-working-cashier.jpg');
+}
+
+.card-3 {
+    background-image: url('assets/small-business-owner-drinking-coffee.jpg');
+}
+
+.card-4 {
+    background-image: url('assets/cute-korean-barista-girl-pouring-coffee-prepare-filter-batch-brew-pour-working-cafe.jpg');
+}
+
+.card-1,
+.card-2,
+.card-3,
+.card-4 {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    text-align: center;
+    height: 360px;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    /* ✅ make it flex */
+    align-items: flex-end;
+    /* ✅ push content to bottom */
+    justify-content: center;
+    /* center text horizontally */
+}
+
+.card-1,
+.card-2,
+.card-3,
+.card-4 {
+    background-size: 100%;
+    transition: 0.5s ease;
+}
+
+.card-1:hover,
+.card-2:hover,
+.card-3:hover,
+.card-4:hover {
+    background-size: 110%;
+}
+
+/* Gradient overlay */
+.card-1::after,
+.card-2::after,
+.card-3::after,
+.card-4::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    /* covers entire card */
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(188, 108, 37, 1));
+    border-radius: 20px;
+    z-index: 1;
+    /* sits behind text */
+}
+
+/* Content styling */
+.content {
+    position: relative;
+    z-index: 2;
+    color: #ffffff;
+    padding: 15px;
+    text-align: center;
+}
+
+.content .text {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.content h3 {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0px 12px 8px;
+}
+
+.content .sub {
+    border-bottom: 1px solid #eaa86e;
+    border-radius: 5px;
+    padding: 0px 5px;
+}
+
+.content h4 {
+    font-size: 20px;
+    margin: 0px 34px 8px;
+    padding-top: 5px;
+}
+
+.content p {
+    font-size: 20px;
+    line-height: 1.4;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.content h4::before {
+    content: ' ';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 13px solid transparent;
+    /* left side invisible */
+    border-right: 9px solid transparent;
+    /* right side invisible */
+    border-top: 13px solid #bc6c25;
+    transform: translate(-100%, 43%) rotate(90deg);
+
+}
+
+.menu {
+    background-image: url('assets/happy-waitress-giving-coffee-customers-while-serving-them-coffee-shop.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    color: #ffffff;
+    padding: 50px 87px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.menu .menu-list {
+    background: rgba(0, 0, 0, 0.65);
+    border-radius: 20px;
+    padding: 70px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.menu .menu-list .menu-text {
+    display: flex;
+    flex-direction: column;
+ text-align: center;
+
+}
+
+.menu .menu-list .menu-text h3 {
+    font-size: 30px;
+    margin: 0px;
+    padding: 10px;
+}
+
+
+.menu-items {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 30px;
+    border-bottom: 1px solid;
+    padding-bottom: 10px;
+
+}
+
+.menu-items .item {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.menu-items .price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #bc6c25;
+}
+
+.menu-list .small-text {
+    width: 100%;
+    text-align: left;
+    padding-top: 10px;
+    color: rgba(255, 255, 255, 0.35);
+}
+.testimonials{
+        background-color: #7c5c52;
+        display: flex;flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+        color: #ffffff;
+
+}
+
+.testimonials .review{
+    text-align: center;
+}
+.testimonials .review h2{
+    font-size: 30px;
+    font-weight: bold;margin: 10px;
+}
+.testimonials .parent-test{
+    border-right: 3px solid #ffffff;
+        padding: 0px 20px 0px 20px;
+}
+.testimonials .parent-test-1{
+    border-left: 3px solid #ffffff;
+    padding: 20px;
+    padding-top: 0;
+}
+.main-profile{
+    display: flex;
+        padding-top: 50px;
+}
+.parent-test .child-test::before{
+    content: " ";
+    height: 0;
+    position: absolute;
+    top:   13px;
+    width: 0;
+    z-index: 1;
+    right: -24px;
+    border: medium solid white;
+    border-width: 20px 0 20px 20px;
+    border-color: transparent transparent transparent white;
+}
+.parent-test-1 .child-test::before{
+        content: " ";
+    height: 0;
+    position: absolute;
+    top: 13px;
+    width: 0;
+    z-index: 1;
+    left: -24px;
+    border: medium solid white;
+    border-width: 20px 20px 20px 0;
+    border-color: transparent white transparent transparent;
+}
+
+.parent-test .child-test{
+    position: relative;
+    border: 3px solid #ffffff;
+    border-radius: 20px;
+    margin: 40px;
+    margin-top: 0;
+}
+.parent-test-1 .child-test{
+    position: relative;
+    border: 3px solid #ffffff;
+    border-radius: 20px;
+    margin: 30px;
+    margin-top: 0;
+}
+ .child-test .profile{
+    background-image: url('assets/mid-section-waitress-wiping-espresso-machine-with-napkin-cafa-c.jpg');
+    background-position: center;
+    padding: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-size: cover;
+    display: flex;
+
+}
+.profile .photo
+{
+    padding: 20px;
+}
+.profile .photo img {
+
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+.about-div{
+    background-color: #b78752;
+    padding: 20px 40px 0px 40px;
+     border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    
+}
+.name h3{
+    font-size: 30px;
+    margin: 26px 20px 0px 0px;
+}
+.name em{
+font-size: 18px;
+}
+.about-profile{
+    border-bottom: 2px solid #ffffff;
+}
+.about-profile p{
+    font-size: 17px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.rating{
+    display: flex;
+    justify-content: space-between;
+}
+
+.stars{
+    padding-top: 20px;
+}
+
+.child-test.opaque{
+    opacity: 0;
+}
+.parent-test .child-test::after {
+    content: ' ';
+    position: absolute;
+   width: 15px;
+    height: 15px;
+    top: 22px;
+    right: -77px;
+    border: 5px solid #7c5c52;
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+.parent-test-1 .child-test::after {
+    content: ' ';
+    position: absolute;
+   width: 15px;
+    height: 15px;
+    top: 22px;
+    left: -67px;
+    border: 5px solid #7c5c52;
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+.contact-us{
+    padding: 50px 87px;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(188, 108, 37, 1)), url('./assets/young-female-barista-wear-face-mask-serving-take-away-hot-coffee-paper-cup-consumer-cafe.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+.contact-page{
+    display: flex;
+    width: 100%;
+    color: #ffffff;
+    gap: 50px;
+
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 636px;
+  margin: auto;              
+}
+.contact-head h2{
+  margin: 0;
+  font-size: 45px;
+  color: #ffffff;
+}
+.contact-head em{
+    
+    color: #ffffff;
+}
+
+.contact-form, .contact-form button .contact-form textarea{
+  width: 100%;
+  padding: 10px;
+}
+
+.full-data {
+    display: flex;
+    width: 100%;
+    gap: 10px;
+}
+.contact-form label{
+    color: #ffffff;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.full-data input{
+    padding: 20px;
+    border: 1px solid #ced4da;
+    background-color: transparent;
+    border-color: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+.textareas textarea{
+    padding: 20px;
+    background-color: transparent;
+    border-color: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+}
+.your-name{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+.mail{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+.textareas{
+    display: flex;
+    flex-direction: column;
+    width: auto;
+}
+.full{
+    text-align: center;
+    padding: 10px;
+}
+.full button{
+    padding: 10px 30px;
+    border-radius: 10px;
+    border: 1px solid #ffffff;
+    background-color: #bc6c25;
+}
+
+.full button:hover{
+
+    border: 1px solid #ffffff;
+    background-color: #ffff;
+    color: #bc6c25;
+}
+.map{
+border-radius: 20px;
+}
+.footer{
+    display: flex;
+    width: 100%;
+    background-color: #bc6c25;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.footer .footer-page{
+    display: flex;
+    padding: 50px 87px;
+    width: 100%;
+}
+.footer-page .locate{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #ffffff;
+}
+.locate .text{
+    display: flex;
+    gap: 10px;
+}
+.locate .pan{
+    display: flex;
+}
+.text p{
+    margin: 0;
+
+}
+.underline{
+    background-color: rgba(255, 255, 255, 0.75);
+    width: 28%;
+    height: 1px;
+    margin: auto 15px 0 15px;
+}
+@media only screen and (max-width:1024px){
+.elements{
+     position: absolute;
+     flex-direction: column;
+         top: 94%;
+    background-color: rgba(0, 0, 0, 1.35);
+    right: 0;
+    left: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.35s ease-in-out;
+}
+.elements.open{
+     position: absolute;
+     flex-direction: column;
+         top: 94%;
+    background-color: rgba(0, 0, 0, 1.35);
+    right: 0;
+    left: 0;
+    max-height: 500px;
+    padding: 40px;
+    z-index: 10;
+}
+.elements .res a{
+    padding: 0;
+    border: none;
+}
+
+.cards{
+    flex-wrap: wrap;
+}
+
+
+.card-1, .card-2, .card-3, .card-4{
+    width: 47.7%;
+}
+.contact-page {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.burger{
+    display: block;
+    color: #ffffff;
+    padding-right: 20px;
+}
+.about{
+    flex-direction: column;
+    padding: 50px;
+}
+.imageabout{
+    max-height: 550px;
+}
+.owners{
+   padding-bottom: 332px;
+}
+.heading h3{
+    font-size: 30px;
+}
+/* .cards{
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+        margin: 20px 20px;
+} */
+
+.menu{
+    flex-direction: column;
+    padding: 70px;
+}
+
+.menu .menu-list{
+    width: 100%;
+    padding: 20px;
+}
+.testimonials{
+    padding: 50px;
+}
+.testimonials .main-profile{
+    padding: 50px 0px;
+}
+.testimonials .parent-test {
+    display: none;
+}
+.testimonials .parent-test-1{
+    padding-right: 0;
+}
+.child-test.opaque ,.child-test{
+    opacity: 1;
+     
+}
+.contact-us{
+    padding: 50px;
+}
+.contact-page{
+    flex-direction: column;
+}
+.footer .footer-page{
+    flex-direction: column;
+    padding: 50px;
+}
+
+.locate-1{
+        line-height: 1.6;
+}
+.map-frame {
+    width: 100%;  
+    height: 250px;
+}
+
+
+}
+    
+@media only screen and (max-width:768px){
+    .container{
+        height: 82vh;
+    }
+    .nav{
+         margin: 30px 30px 0px 30px;
+    }
+    /* .elements{
+        display: none;
+    } */
+.burger{
+    display: block;
+    color: #ffffff;
+    padding-right: 20px;
+}
+.about{
+    flex-direction: column;
+    padding: 50px;
+}
+.imageabout{
+    max-height: 400px;
+}
+.textabout h3{
+    padding-bottom: 0;
+    line-height: 67px;
+}
+.textabout p {
+    line-height: 24px;
+}
+.owners{
+    padding: 50px;
+}
+.heading h3{
+    font-size: 30px;
+}
+.cards{
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+        margin: 20px 20px;
+}
+.cards .card-1{
+    background-position: top;
+}
+
+.card-1, .card-2, .card-3, .card-4{
+    width: 100%;
+}
+.menu{
+    flex-direction: column;
+    padding: 70px;
+}
+
+.menu .menu-list{
+    width: 100%;
+    padding: 20px;
+}
+.testimonials{
+    padding: 50px;
+}
+.testimonials .main-profile{
+    padding: 50px 0px;
+}
+.testimonials .parent-test {
+    display: none;
+}
+.testimonials .parent-test-1{
+    padding-right: 0;
+}
+.child-test.opaque ,.child-test{
+    opacity: 1;
+}
+.contact-us{
+    padding: 50px;
+}
+.contact-page{
+    flex-direction: column;
+}
+.footer .footer-page{
+    flex-direction: column;
+    padding: 50px;
+}
+
+.locate-1{
+        line-height: 1.6;
+}
+.map-frame {
+    width: 100%;  
+    height: 250px;
+}
+}
